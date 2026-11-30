@@ -1,15 +1,15 @@
 ---
 title: Seguridad y privacidad
-description: Dónde se guardan los datos del liceo, quién puede verlos y qué no guarda HaNet.
+description: Dónde se guardan los datos de la institución, quién puede verlos y qué no guarda HaNet.
 ---
 
-HaNet trabaja con datos de menores de edad, así que parte de una regla simple: **cada persona ve solo lo que le corresponde, y el servidor lo revisa en cada consulta.**
+HaNet trabaja con datos de menores de edad. Cada persona ve solo lo que le corresponde, y el servidor lo revisa en cada consulta.
 
 ## Dónde viven los datos
 
 | Qué | Dónde |
 | --- | --- |
-| **Base de datos** (cuentas, lista del liceo, cursos, Calendar, ClassHall, notas) | Firestore de Google Cloud, en **Santiago de Chile**, en tres bases separadas. |
+| **Base de datos** (cuentas, lista de la institución, cursos, Calendar, ClassHall, notas) | Firestore de Google Cloud, en **Santiago de Chile**, en tres bases separadas. |
 | **Funciones** que leen y escriben esa base | Google Cloud, en **Santiago de Chile**. Las tareas programadas (como el resumen de las 7:00) corren en São Paulo, porque Google no las ofrece en Santiago. Los calendarios del curso (iCal) suscritos antes del 21 de noviembre de 2026 siguen respondiendo desde Estados Unidos. |
 | **Archivos** (material, entregas y fotos) | Cloud Storage de Firebase (Google Cloud). |
 | **Inicio de sesión** | Firebase Authentication, el servicio de cuentas de Google. |
@@ -34,7 +34,7 @@ HaNet trabaja con datos de menores de edad, así que parte de una regla simple: 
 - **Ni el identificador del teléfono:** cada dispositivo recibe un número aleatorio propio de HaNet.
 - **Ni quién votó qué:** cada voto marca que la persona ya votó y suma uno a la opción, sin unir una cosa con la otra. El voto no se puede cambiar.
 - **Ni la nota en las notificaciones:** el aviso de una nota nueva nunca la muestra.
-- **Ni el código de invitación en texto:** el liceo lo ve una sola vez; después solo queda su huella (hash).
+- **Ni el código de invitación en texto:** la institución lo ve una sola vez; después solo queda su huella (hash).
 
 ## Protecciones de la cuenta
 

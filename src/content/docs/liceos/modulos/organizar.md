@@ -1,6 +1,6 @@
 ---
 title: Organizar
-description: Notificaciones, eventos, entradas, avisos, votaciones y el aniversario de tu liceo en un solo lugar, para el CEE y la administración.
+description: Notificaciones, eventos, entradas, avisos, votaciones y el aniversario de tu institución en un solo lugar, para el CEE y la administración.
 ---
 
 Organizar reúne en la app todo lo que hacen el CEE y la administración: notificaciones, eventos, entradas, avisos, votaciones, los Presidentes de curso y el aniversario.
@@ -27,30 +27,30 @@ Para lo que no puede esperar: un cambio de sala, un recordatorio, una citación.
 
 | Destinatarios | Administración | CEE |
 | --- | :-: | :-: |
-| Todo el liceo o una jornada (con opción de sumar docentes y administración) | ✓ | ✓ |
+| Toda la institución o una jornada (con opción de sumar docentes y administración) | ✓ | ✓ |
 | Algunos cursos | ✓ | ✓ |
 | Los Presidentes de curso o las Directivas | ✓ | ✓ |
 | Un grupo guardado ("Grupos de estudiantes") | ✓ | |
 | Estudiantes elegidos uno por uno | ✓ | |
 
-3. Si quieres, haz que al tocarla abra el Calendar o un evento del liceo.
+3. Si quieres, haz que al tocarla abra el Calendar o un evento de la institución.
 4. Revisa cómo quedará y confirma **"¿Enviar a N personas?"**.
 
-- Sale a nombre del Espacio (la Comunidad del liceo o el CEE), no de una persona.
+- Sale a nombre del Espacio (la Comunidad de la institución o el CEE), no de una persona.
 - **Una notificación enviada no se borra.** Revísala antes de confirmar.
 - Una jornada incluye también a quienes todavía no eligen la suya.
-- Cada liceo puede enviar hasta **5 al día desde el CEE** y **30 al día desde la administración**.
+- Cada institución puede enviar hasta **5 al día desde el CEE** y **30 al día desde la administración**.
 - **Enviadas** muestra el historial. La administración ve quién envió cada una; el CEE ve las suyas.
 
 ## Publicar
 
-- **Un aviso:** se publica en el Feed, en el Espacio que te corresponde (la Comunidad del liceo para la administración, el Espacio del CEE para el CEE). Ver [Feed](../feed/).
+- **Un aviso:** se publica en el Feed, en el Espacio que te corresponde (la Comunidad de la institución para la administración, el Espacio del CEE para el CEE). Ver [Feed](../feed/).
 - **Una votación:** abre el formulario con la votación lista. Siempre anónima.
 - **Un evento:** elige el tipo:
 
 | Tipo | Para qué |
 | --- | --- |
-| **De la institución** | En Eventos, para todo el liceo o una jornada, con o sin inscripción. Ver [Eventos del liceo](../eventos/). |
+| **De la institución** | En Eventos, para toda la institución o una jornada, con o sin inscripción. Ver [Eventos de la institución](../eventos/). |
 | **Privado o formal** | Una gala o una velada: solo lo ven quienes tienen entrada. Ver [Entradas](../entradas/). |
 
 ## El día del evento

@@ -1,9 +1,9 @@
 ---
 title: ClassHall
-description: Las clases del liceo en HaNet. Anuncios, material, evaluaciones con su tabla de especificaciones y tareas con entregas.
+description: Las clases de la institución en HaNet. Anuncios, material, evaluaciones con su tabla de especificaciones y tareas con entregas.
 ---
 
-ClassHall reúne las clases del liceo. Cada asignatura de un curso es un **Hall**: ahí el docente publica anuncios, material, evaluaciones y tareas, y los estudiantes entregan.
+ClassHall reúne las clases de la institución. Cada asignatura de un curso es un **Hall**: ahí el docente publica anuncios, material, evaluaciones y tareas, y los estudiantes entregan.
 
 ![Pantalla de un Hall de Matemáticas en ClassHall](../../../../assets/capturas/classhall.jpg)
 

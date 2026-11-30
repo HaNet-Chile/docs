@@ -15,7 +15,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'HaNet Docs',
-      description: 'La guía de HaNet para los liceos que lo usan: primeros pasos, roles y el detalle de cada módulo.',
+      description: 'La guía de HaNet para las instituciones que lo usan: primeros pasos, roles y el detalle de cada módulo.',
       defaultLocale: 'root',
       locales: { root: { label: 'Español', lang: 'es' } },
       logo: { src: './src/assets/hanet.svg', alt: 'HaNet' },
@@ -43,7 +43,7 @@ export default defineConfig({
             { label: 'Horario', slug: 'liceos/modulos/horario' },
             { label: 'Días sin clases', slug: 'liceos/modulos/dias-sin-clases' },
             { label: 'ClassHall', slug: 'liceos/modulos/classhall' },
-            { label: 'Eventos del liceo', slug: 'liceos/modulos/eventos' },
+            { label: 'Eventos de la institución', slug: 'liceos/modulos/eventos' },
             { label: 'Organizar', slug: 'liceos/modulos/organizar' },
             { label: 'Notificaciones', slug: 'liceos/modulos/notificaciones' },
             { label: 'Herramientas', slug: 'liceos/modulos/herramientas' },

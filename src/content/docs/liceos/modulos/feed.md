@@ -1,9 +1,9 @@
 ---
 title: Feed y votaciones
-description: Comunicados del liceo, del CEE y de cada curso, con reacciones y votaciones siempre anónimas.
+description: Comunicados de la institución, del CEE y de cada curso, con reacciones y votaciones siempre anónimas.
 ---
 
-El Feed reúne los comunicados del liceo en un solo lugar, en vez de diarios murales y cadenas de WhatsApp. Publican quienes tienen un rol; los estudiantes leen, reaccionan y votan.
+El Feed reúne los comunicados de la institución en un solo lugar, en vez de diarios murales y cadenas de WhatsApp. Publican quienes tienen un rol; los estudiantes leen, reaccionan y votan.
 
 ![Pantalla del Feed con una votación del CEE](../../../../assets/capturas/feed.jpg)
 
@@ -13,12 +13,12 @@ Cada publicación sale a nombre de un **Espacio**, no de una persona:
 
 | Espacio | Quién publica | A quién le llega |
 | --- | --- | --- |
-| **Comunidad** del liceo | La administración | Todo el liceo, una jornada o algunos cursos. |
-| **CEE** del liceo | El Centro de Estudiantes | Todo el liceo. |
+| **Comunidad** de la institución | La administración | Toda la institución, una jornada o algunos cursos. |
+| **CEE** de la institución | El Centro de Estudiantes | Toda la institución. |
 | **Directiva** de cada curso | La Directiva de ese curso | Solo su curso. |
 | **HaNet** | El equipo de HaNet | Todas las instituciones con Feed. |
 
-La administración ve todas las publicaciones de su liceo.
+La administración ve todas las publicaciones de su institución.
 
 ## Publicar
 
@@ -44,7 +44,7 @@ No hay comentarios ni publicaciones de estudiantes.
 
 Una publicación puede llevar una votación. Es un módulo aparte, que necesita el Feed activo.
 
-**Quién crea votaciones:** la administración (en la Comunidad del liceo) y el CEE (en su Espacio).
+**Quién crea votaciones:** la administración (en la Comunidad de la institución) y el CEE (en su Espacio).
 
 1. Escribe la pregunta y las opciones.
 2. Elige cuánto dura: 1 día, 3 días, 1 semana o 2 semanas.
@@ -54,7 +54,7 @@ Una votación no se puede cambiar una vez publicada.
 
 ### Siempre anónimas
 
-Nadie puede ver qué votó cada persona: ni el liceo ni HaNet. Cada cuenta vota una vez y no puede cambiar su voto. HaNet solo guarda que esa cuenta ya votó y suma uno a la opción elegida, sin unir una cosa con la otra.
+Nadie puede ver qué votó cada persona: ni la institución ni HaNet. Cada cuenta vota una vez y no puede cambiar su voto. HaNet solo guarda que esa cuenta ya votó y suma uno a la opción elegida, sin unir una cosa con la otra.
 
 ## Notificaciones del Feed
 

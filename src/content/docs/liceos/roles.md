@@ -3,19 +3,19 @@ title: Roles y permisos
 description: Qué puede hacer cada rol en HaNet y quién lo asigna.
 ---
 
-Cada cuenta tiene un rol dentro de su liceo. El rol viaja firmado en la sesión y el servidor lo revisa en cada acción: no basta con esconder un botón.
+Cada cuenta tiene un rol dentro de su institución. El rol viaja firmado en la sesión y el servidor lo revisa en cada acción.
 
 ## Los roles
 
 | Rol | Quién es | Qué hace en HaNet |
 | --- | --- | --- |
-| **Estudiante** | Todo estudiante del liceo. | Ve su curso, sus clases y sus notas, entrega tareas, se inscribe en eventos, recibe entradas, reacciona y vota. |
+| **Estudiante** | Todo estudiante de la institución. | Ve su curso, sus clases y sus notas, entrega tareas, se inscribe en eventos, recibe entradas, reacciona y vota. |
 | **Directiva** | La directiva de un curso (estudiantes). | Lo del estudiante, más editar el Calendar y el horario de su curso y publicar en el Espacio de su curso en el Feed. |
 | **CEE** | El Centro de Estudiantes. | Edita el Calendar, organiza eventos, entradas y votaciones, publica en el Espacio del CEE y organiza el aniversario. |
 | **Docente** | Profesoras y profesores. | Crea y administra sus clases, publica material, tareas y evaluaciones, revisa entregas, pone notas y confirma las evaluaciones que agenda el curso. |
-| **Admin** | Dirección, inspectoría o quien administra HaNet en el liceo. | Todo lo de su institución: eventos, entradas, comunicados, notas, suspensiones de clases y resultados. |
+| **Admin** | Dirección, inspectoría o quien administra HaNet en la institución. | Todo lo de su institución: eventos, entradas, comunicados, notas, suspensiones de clases y resultados. |
 
-Además existe el rol **HNT**, del equipo de HaNet, que administra las instituciones y ayuda a cada liceo a configurarse.
+Además existe el rol **HNT**, del equipo de HaNet, que administra las instituciones y ayuda a cada institución a configurarse.
 
 ## Quién puede hacer qué
 
@@ -27,10 +27,10 @@ Además existe el rol **HNT**, del equipo de HaNet, que administra las instituci
 | Poner y publicar notas | | | | Sus Halls | ✓ |
 | Suspender clases o adelantar la salida | | | | | ✓ |
 | Enviar notificaciones desde Organizar | | | Sin elegir por nombre | | ✓ |
-| Publicar eventos del liceo | | | ✓ | | ✓ |
+| Publicar eventos de la institución | | | ✓ | | ✓ |
 | Emitir y escanear entradas | | | ✓ | Si lo autorizan | ✓ |
-| Publicar en el Feed | | Espacio del curso | Espacio del CEE | | Comunidad del liceo |
-| Crear votaciones | | | Espacio del CEE | | Comunidad del liceo |
+| Publicar en el Feed | | Espacio del curso | Espacio del CEE | | Comunidad de la institución |
+| Crear votaciones | | | Espacio del CEE | | Comunidad de la institución |
 | Organizar el aniversario | | | ✓ | | ✓ |
 | Ver resultados de Electividad | El suyo | El suyo | El suyo | | Toda la institución |
 
@@ -53,8 +53,8 @@ Algunas tareas se asignan a una persona sin cambiar su rol:
 
 | Rol | Quién lo asigna |
 | --- | --- |
-| Admin | El equipo de HaNet, a pedido de la dirección del liceo. |
-| Docente, CEE y Estudiante | La administración del liceo, en el [panel web](../panel-web/). |
+| Admin | El equipo de HaNet, a pedido de la dirección de la institución. |
+| Docente, CEE y Estudiante | La administración de la institución, en el [panel web](../panel-web/). |
 | Directiva | La administración o el CEE, en el panel web. |
 
 Cuando alguien deja un cargo (por ejemplo, al elegir una nueva Directiva), cambia su rol en el panel. La persona recibe una alerta de seguridad con el cambio.
