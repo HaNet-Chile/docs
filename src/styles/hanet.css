@@ -7,6 +7,10 @@
   font-display: swap;
 }
 
+/* En el teléfono: sin el destello azul al tocar y sin la espera del doble toque. */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, summary { touch-action: manipulation; }
+
 :root,
 ::backdrop {
   --sl-font: 'DM Sans Variable', system-ui, sans-serif;
@@ -71,8 +75,10 @@ starlight-theme-select select,
   border-color: #ef2274;
   color: #fff;
 }
-.sl-link-button.primary:hover,
-.action.primary:hover { background: #d81d68; border-color: #d81d68; color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .sl-link-button.primary:hover,
+  .action.primary:hover { background: #d81d68; border-color: #d81d68; color: #fff; }
+}
 
 /* Íconos de las tarjetas: un solo color (rosa) en vez del arcoíris de Starlight. */
 .card .icon {
@@ -98,3 +104,7 @@ starlight-theme-select select,
   border-radius: 28px;
   border: 1px solid var(--sl-color-gray-5);
 }
+
+/* Respuesta al apretar, ahora que el teléfono no pinta su destello. */
+.sl-link-button, .action { transition: transform 120ms ease, background-color 150ms ease; }
+.sl-link-button:active, .action:active { transform: scale(0.97); }

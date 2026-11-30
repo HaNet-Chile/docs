@@ -20,6 +20,11 @@ export default defineConfig({
       locales: { root: { label: 'Español', lang: 'es' } },
       logo: { src: './src/assets/hanet.svg', alt: 'HaNet' },
       favicon: '/favicon.svg',
+      // Barra de estado del teléfono del color del encabezado, en cada tema.
+      head: [
+        { tag: 'meta', attrs: { name: 'theme-color', media: '(prefers-color-scheme: dark)', content: '#282829' } },
+        { tag: 'meta', attrs: { name: 'theme-color', media: '(prefers-color-scheme: light)', content: '#ffffff' } },
+      ],
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/HaNet-Chile/hanetcl' }],
       customCss: ['@fontsource-variable/dm-sans', './src/styles/hanet.css'],
       editLink: { baseUrl: 'https://github.com/HaNet-Chile/docs/edit/main/' },
