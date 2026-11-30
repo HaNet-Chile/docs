@@ -3,15 +3,15 @@ title: Panel web
 description: El panel de HaNet para el trabajo de escritorio. Qué hace cada rol y cómo se entra con verificación en dos pasos.
 ---
 
-El panel web es HaNet para el computador de quienes trabajan en el liceo: listas largas, cargas masivas, revisar entregas una tras otra y ver más datos que en la app. Lo que se hace una vez al día desde el teléfono sigue en la app.
+El panel web es HaNet para el computador de quienes trabajan en la institución: listas largas, cargas masivas, revisar entregas una tras otra y ver más datos que en la app. Lo que se hace una vez al día desde el teléfono sigue en la app.
 
 **Quién entra:** administración, docentes, CEE y Directiva. Los estudiantes no tienen panel.
 
-El equipo de HaNet te entrega el link del panel al sumar tu liceo.
+El equipo de HaNet te entrega el link del panel al sumar tu institución.
 
 ## Cómo se entra
 
-Al panel se entra con la misma cuenta de la app (el HaNet ID) y, **siempre**, un segundo paso. Así, una contraseña filtrada no basta para abrir los datos del liceo.
+Al panel se entra con la misma cuenta de la app (el HaNet ID) y, **siempre**, un segundo paso. Si alguien consigue tu contraseña, igual no entra sin ese segundo paso.
 
 1. Escribe el correo y la contraseña de tu cuenta de HaNet.
 2. En la pantalla **"Confirma que eres tú"**, usa uno de estos:
@@ -47,7 +47,7 @@ En **Mi institución**:
 - **Personas y roles:** nombra docentes, Directiva, CEE o estudiantes, y desvincula cuentas. El rol Admin lo asigna el equipo de HaNet.
 - **Cargar nómina:** carga o actualiza la lista de personas pegando desde una planilla.
 - **Código de invitación:** genera uno nuevo si el actual se perdió.
-- **Módulos:** ves cuáles tiene activos tu liceo. Para cambiarlos, escríbenos.
+- **Módulos:** ves cuáles tiene activos tu institución. Para cambiarlos, escríbenos.
 
 Además, **Eventos** y todo lo del área Docente.
 
@@ -59,7 +59,7 @@ Además, **Eventos** y todo lo del área Docente.
 
 ### Comunidad
 
-- **Eventos** (CEE y administración): crea y edita los eventos del liceo y descarga los inscritos en un archivo para Excel.
+- **Eventos** (CEE y administración): crea y edita los eventos de la institución y descarga los inscritos en un archivo para Excel.
 - **Directivas de curso** (CEE): nombra a la Directiva de cada curso.
 - **Calendar del curso** (Directiva, CEE y administración, si tienen curso): para revisar el Calendar en pantalla grande. Para agregar o cambiar eventos se usa la app.
 

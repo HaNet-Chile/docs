@@ -1,13 +1,13 @@
 ---
 title: Aniversario
-description: Alianzas, marcador en vivo, actividades con puntos, plazos y pruebas flash para la semana de aniversario del liceo.
+description: Alianzas, marcador en vivo, actividades con puntos, plazos y pruebas flash para la semana de aniversario de la institución.
 ---
 
 El módulo Aniversario lleva la semana de alianzas a la app: cada estudiante ve su alianza, el marcador en vivo, lo que viene hoy y los plazos, y le llegan las pruebas flash al instante.
 
 ![Pantalla del Aniversario con el marcador de alianzas](../../../../assets/capturas/alianzas.jpg)
 
-**Quién lo organiza:** el CEE y la administración, desde [Organizar](../organizar/) o el botón "Organizar" dentro del Aniversario. Todo el liceo lo ve.
+**Quién lo organiza:** el CEE y la administración, desde [Organizar](../organizar/) o el botón "Organizar" dentro del Aniversario. Toda la institución lo ve.
 
 ## Armar el aniversario
 
@@ -49,7 +49,7 @@ Crea plazos para lo que las alianzas deben entregar o inscribir antes de una fec
 
 ## Avisos
 
-Los avisos del aniversario son publicaciones del [Feed](../feed/) con el tag **#Aniversario**. Las de la Comunidad del liceo o del CEE pueden salir con **"Avisar a las alianzas"**, que manda una notificación a los estudiantes de las alianzas. La página del Aniversario muestra los últimos, y la lista completa está en "Avisos".
+Los avisos del aniversario son publicaciones del [Feed](../feed/) con el tag **#Aniversario**. Las de la Comunidad de la institución o del CEE pueden salir con **"Avisar a las alianzas"**, que manda una notificación a los estudiantes de las alianzas. La página del Aniversario muestra los últimos, y la lista completa está en "Avisos".
 
 ## La premiación
 

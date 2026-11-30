@@ -44,7 +44,7 @@ Opcional, en Configuraciones → Privacidad. Con él, HaNet pide Face ID, huella
 
 ## Lo que conviene saber
 
-- **El promedio oficial es el del liceo.** El que ve el estudiante es aproximado: los semestres se cuentan por la fecha de la evaluación (enero a julio el 1°, agosto a diciembre el 2°) y el anual promedia los dos.
+- **El promedio oficial es el de la institución.** El que ve el estudiante es aproximado: los semestres se cuentan por la fecha de la evaluación (enero a julio el 1°, agosto a diciembre el 2°) y el anual promedia los dos.
 - Las notas conceptuales no entran al promedio.
 - Notas no reemplaza el libro de clases. El libro de clases digital (Notebook) llega después de la beta.
-- Quién ve una nota: el estudiante, su docente y la administración de su liceo.
+- Quién ve una nota: el estudiante, su docente y la administración de su institución.

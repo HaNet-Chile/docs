@@ -1,13 +1,13 @@
 ---
-title: Eventos del liceo
-description: Actividades del liceo con inscripción, reacciones y asistencia con HN-QR, y los panoramas de la ciudad en Cerca de mí.
+title: Eventos de la institución
+description: Actividades de la institución con inscripción, reacciones y asistencia con HN-QR, y los panoramas de la ciudad en Cerca de mí.
 ---
 
 ¿Tienes una actividad en el patio, una charla o una feria? Publícala en Eventos y llega a los estudiantes de la jornada que elijas.
 
-![Pantalla de Eventos del liceo](../../../../assets/capturas/eventos.jpg)
+![Pantalla de Eventos de la institución](../../../../assets/capturas/eventos.jpg)
 
-Eventos tiene dos pestañas: **En mi institución**, con lo que publica el liceo, y **Cerca de mí**, con panoramas de la ciudad.
+Eventos tiene dos pestañas: **En mi institución**, con lo que publica la institución, y **Cerca de mí**, con panoramas de la ciudad.
 
 **Quién publica:** el CEE y la administración.
 
@@ -53,4 +53,4 @@ Panoramas de la ciudad (conciertos, ferias, obras) que carga el equipo de HaNet,
 
 Los panoramas se eligen pensando en estudiantes: al cargar uno, HaNet advierte al equipo si parece no apto (una discoteca, un evento para mayores de 18 o con barra libre).
 
-¿Tu liceo quiere sumar un evento abierto a la ciudad? Escríbenos a [muxp@muxp.art](mailto:muxp@muxp.art).
+¿Tu institución quiere sumar un evento abierto a la ciudad? Escríbenos a [muxp@muxp.art](mailto:muxp@muxp.art).

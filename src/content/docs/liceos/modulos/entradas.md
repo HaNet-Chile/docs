@@ -3,7 +3,7 @@ title: Entradas
 description: Emite entradas con QR para galas, veladas y eventos con cupo, y revísalas en la puerta con el teléfono.
 ---
 
-Ofrece y emite entradas para los eventos del liceo, y sigue en vivo quiénes llegaron y quiénes no. Cada entrada tiene un QR que cambia solo, así que una captura de pantalla no sirve en la puerta.
+Ofrece y emite entradas para los eventos de la institución, y sigue en vivo quiénes llegaron y quiénes no. Cada entrada tiene un QR que cambia solo, así que una captura de pantalla no sirve en la puerta.
 
 ![Pantalla de una entrada para la velada de aniversario](../../../../assets/capturas/entradas.jpg)
 
@@ -22,7 +22,7 @@ Un evento privado o formal solo lo ven quienes tienen una entrada.
 
 ## Emitir las entradas
 
-### Por curso, desde la lista del liceo
+### Por curso, desde la lista de la institución
 
 1. En el evento, toca **"Emitir por curso"**.
 2. Elige los cursos (o todos).
@@ -38,7 +38,7 @@ Los Presidentes de curso se nombran en Organizar → Presidentes de curso.
 
 **"Enviar una entrada"** a:
 
-- **Alguien del liceo:** la entrada le llega a su perfil, con un aviso.
+- **Alguien de la institución:** la entrada le llega a su perfil, con un aviso.
 - **Un invitado, con link:** escribe su nombre y comparte el link por el medio que prefieras. El invitado abre el link y ahí ve su entrada con el QR, **sin crear una cuenta**. El link sirve una vez y dura hasta el evento.
 
 ### La lista

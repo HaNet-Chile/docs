@@ -3,7 +3,7 @@ title: Notificaciones
 description: Qué avisa HaNet, a quién, cómo se apaga cada aviso y dónde queda guardado todo lo que llega.
 ---
 
-HaNet avisa lo importante en el momento justo y guarda cada aviso en la sección **Notificaciones**, al final del Inicio. Así nada se pierde, aunque alguien tenga los avisos apagados.
+HaNet guarda cada aviso en la sección **Notificaciones**, al final del Inicio, aunque la persona tenga los avisos apagados.
 
 ## La sección Notificaciones
 
@@ -11,7 +11,7 @@ HaNet avisa lo importante en el momento justo y guarda cada aviso en la sección
 - Para abrirlas, se desliza hacia arriba pasado el final del Inicio y se suelta cuando la flecha se da vuelta. En la web, se toca el resumen.
 - Para volver, se desliza hacia abajo o se toca "Inicio".
 
-Todo lo que el liceo envía queda guardado ahí, aunque la persona no tenga un teléfono que reciba notificaciones o tenga ese aviso apagado.
+Todo lo que la institución envía queda guardado ahí, aunque la persona no tenga un teléfono que reciba notificaciones o tenga ese aviso apagado.
 
 ## Qué avisa HaNet
 
@@ -25,7 +25,7 @@ Todo lo que el liceo envía queda guardado ahí, aunque la persona no tenga un t
 | Entrega revisada | Quien entregó | Igual que el anterior |
 | Nota nueva o corregida (nunca muestra la nota) | El estudiante | Igual que el anterior |
 | Publicación del Feed enviada como notificación | Quienes ven la publicación | "Publicaciones enviadas como notificación" |
-| Notificación del liceo o del CEE, enviada desde [Organizar](../organizar/#notificaciones) | Quienes elige quien la envía | "Avisos de tu liceo" |
+| Notificación de la institución o del CEE, enviada desde [Organizar](../organizar/#notificaciones) | Quienes elige quien la envía | "Avisos de tu liceo" |
 | Pruebas flash y plazos del aniversario | La alianza o sus jefes | "Pruebas flash y plazos de tu alianza" |
 | Entrada recibida | Quien la recibe | No se apaga |
 | Suspensión de clases o salida anticipada | Los cursos afectados | No se apaga |

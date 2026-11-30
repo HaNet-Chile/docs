@@ -1,9 +1,9 @@
 ---
 title: Días sin clases
-description: Suspender las clases o adelantar la salida, para todo el liceo o algunos cursos, y que el Calendar, las pruebas y los avisos se ajusten solos.
+description: Suspender las clases o adelantar la salida, para toda la institución o algunos cursos, y que el Calendar, las pruebas y los avisos se ajusten solos.
 ---
 
-Cuando el liceo suspende las clases o adelanta la salida, HaNet lo refleja en todas partes con un solo cambio.
+Cuando la institución suspende las clases o adelanta la salida, HaNet lo refleja en todas partes con un solo cambio.
 
 **Quién lo usa:** solo la administración (rol Admin).
 
@@ -14,7 +14,7 @@ Cuando el liceo suspende las clases o adelanta la salida, HaNet lo refleja en to
 | **Suspensión de clases** | Las clases de ese día no se hacen. |
 | **Salida anticipada** | Las clases después de la hora de salida no se hacen. |
 
-Cada cambio vale para **todo el liceo** o para **algunos cursos**, y lleva un motivo breve.
+Cada cambio vale para **toda la institución** o para **algunos cursos**, y lleva un motivo breve.
 
 ## Cómo se marca
 
