@@ -21,7 +21,7 @@ Además existe el rol **HNT**, del equipo de HaNet, que administra las instituci
 
 | Acción | Estudiante | Directiva | CEE | Docente | Admin |
 | --- | :-: | :-: | :-: | :-: | :-: |
-| Agregar eventos al Calendar del curso | | Su curso | ✓ | | ✓ |
+| Agregar eventos al Calendar del curso | | Su curso | Su curso | | Su curso¹ |
 | Editar el horario del plan común | | Su curso | | | ✓ |
 | Crear Halls y publicar en ellos | | | | ✓ | ✓ |
 | Poner y publicar notas | | | | Sus Halls | ✓ |
@@ -32,7 +32,9 @@ Además existe el rol **HNT**, del equipo de HaNet, que administra las instituci
 | Publicar en el Feed | | Espacio del curso | Espacio del CEE | | Comunidad de la institución |
 | Crear votaciones | | | Espacio del CEE | | Comunidad de la institución |
 | Organizar el aniversario | | | ✓ | | ✓ |
-| Ver resultados de Electividad | El suyo | El suyo | El suyo | | Toda la institución |
+| Ver resultados de Electividad | El suyo | El suyo | El suyo | | Próximamente |
+
+¹ El Calendar se edita en el curso de la propia cuenta. La administración suele tener el curso `Docente`, así que los eventos de un curso los agrega su Directiva; las suspensiones y salidas anticipadas sí las marca la administración para cualquier curso.
 
 ## Cargos que no cambian el rol
 

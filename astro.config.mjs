@@ -38,6 +38,16 @@ export default defineConfig({
             { label: 'Cómo entra cada persona', slug: 'liceos/registro' },
             { label: 'Roles y permisos', slug: 'liceos/roles' },
             { label: 'Panel web', slug: 'liceos/panel-web' },
+            { label: 'Guías por rol (PDF)', slug: 'liceos' },
+          ],
+        },
+        {
+          label: 'Para la administración',
+          items: [
+            { label: 'Guía técnica', slug: 'liceos/administracion' },
+            { label: 'Personas, nómina y roles', slug: 'liceos/administracion/personas' },
+            { label: 'Año escolar y cierre', slug: 'liceos/administracion/ano-escolar' },
+            { label: 'Resolver problemas', slug: 'liceos/administracion/problemas' },
           ],
         },
         {
