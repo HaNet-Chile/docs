@@ -42,6 +42,15 @@ export default defineConfig({
           ],
         },
         {
+          label: 'Para la administración',
+          items: [
+            { label: 'Guía técnica', slug: 'liceos/administracion' },
+            { label: 'Personas, nómina y roles', slug: 'liceos/administracion/personas' },
+            { label: 'Año escolar y cierre', slug: 'liceos/administracion/ano-escolar' },
+            { label: 'Resolver problemas', slug: 'liceos/administracion/problemas' },
+          ],
+        },
+        {
           label: 'La base',
           items: [
             { label: 'Todos los módulos', slug: 'liceos/modulos' },

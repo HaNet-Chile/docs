@@ -35,11 +35,11 @@ Con eso, tu HaNet ID queda vinculado a la institución. Tus clases de plan comú
 | "No funciona el código" de invitación | Revisar que las cuatro palabras vayan en el orden correcto. Si sigue fallando, la institución pudo haber cambiado el código: pedir el nuevo a quien administra HaNet. |
 | No llega el link al correo institucional | Revisar spam. Si sigue sin llegar, ese correo no está en la lista de la institución o está escrito distinto. La administración lo corrige en la lista y la vuelve a cargar. |
 | Los datos que aparecen no son míos o el curso está mal | No continuar. Avisar a la administración para corregir la lista. |
-| Cambió de curso | La administración actualiza su fila en la lista y la vuelve a cargar. |
+| Cambió de curso | La administración corrige su fila en la lista, la vuelve a cargar y lo desvincula. Al abrir la app, vuelve a vincular su correo y entra al curso nuevo. |
 | Olvidó su contraseña | En la pantalla de entrada, "Olvidé mi contraseña". Llega un link al correo de la cuenta. |
 
 :::note[Para quienes administran]
-Casi todos los problemas para entrar se resuelven en la lista de personas: un correo mal escrito, una persona que faltaba o un curso con otro nombre. Corrige la planilla y vuelve a cargarla; las filas que ya estaban se actualizan.
+Casi todos los problemas para entrar se resuelven en la lista de personas: un correo mal escrito, una persona que faltaba o un curso con otro nombre. Corrige la planilla y vuelve a cargarla; las filas que ya estaban se actualizan. Más casos en [Resolver problemas](../administracion/problemas/).
 :::
 
 ## Seguridad de la cuenta
